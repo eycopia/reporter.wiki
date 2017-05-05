@@ -1,7 +1,7 @@
 **Reporter** es un generador de reportes de código abierto; con el cual puedes crear fácilmente grillas desde la interfaz gráfica. Reporter esta construido sobre [codeigniter.com](Codeigniter) y el plugin para Jquery, [https://datatables.net/](DataTables), dos conocidas y bien documentadas librerías para poder extender sus funcionalidades sin dificultad.
 
 ## Recursos
-* [Instalación](https://github.com/eycopia/reporter/wiki/Home/_edit#instalaci%C3%B3n)
+* [Instalación](https://github.com/eycopia/reporter/wiki/Home#instalaci%C3%B3n)
 * [Ejemplos](https://github.com/eycopia/reporter/wiki/Ejemplos)
 * [API](https://github.com/eycopia/reporter/wiki/API)
 
