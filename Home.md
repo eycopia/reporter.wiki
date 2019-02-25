@@ -13,8 +13,11 @@ Debes [descargar](https://github.com/eycopia/reporter/archive/master.zip) o [clo
 
 ###Instalar las dependencias de Composer
 `composer install`
+
 Incluir el autoload de composer en el archivo index.php en la raíz de tu proyecto, así:
+
 `require_once __DIR__ . "/vendor/autoload.php";
+
 require_once BASEPATH.'core/CodeIgniter.php';`
 
 ###Base de datos
