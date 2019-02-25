@@ -11,7 +11,8 @@ Debes [descargar](https://github.com/eycopia/reporter/archive/master.zip) o [clo
 
 **Nota:** Debes tener cuidado con reemplazar el archivo [application/config/autoload.php](https://github.com/eycopia/reporter/blob/master/application/config/autoload.php), que esta incluido en el este repositorio; deberias comprobar antes que no estas borrando alguna configuración importante de tu proyecto.
 
-###Instalar las dependencias de Composer
+### Instalar las dependencias de Composer
+
 `composer install`
 
 Incluir el autoload de composer en el archivo index.php en la raíz de tu proyecto, así:
@@ -20,7 +21,7 @@ Incluir el autoload de composer en el archivo index.php en la raíz de tu proyec
 
 `require_once BASEPATH.'core/CodeIgniter.php';`
 
-###Base de datos
+### Base de datos
 Restaurar en tu base de datos el archivo ReporterExample.php ubicado dentro de la carpeta doc.
 
  
